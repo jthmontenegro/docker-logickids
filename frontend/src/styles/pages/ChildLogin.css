@@ -1,0 +1,134 @@
+.child-login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 80px);
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.child-login-card {
+  background-color: white;
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+  width: 100%;
+  max-width: 420px;
+  animation: fadeInUp 0.5s ease;
+}
+
+.child-login-title {
+  text-align: center;
+  color: #4CAF50;
+  margin-bottom: 10px;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.child-login-subtitle {
+  text-align: center;
+  color: #333;
+  margin-bottom: 10px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.child-login-description {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.child-login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.child-login-input {
+  padding: 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  font-size: 20px;
+  text-align: center;
+  letter-spacing: 4px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+.child-login-input:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 3px rgba(76,175,80,0.2);
+}
+
+.child-login-button {
+  padding: 16px;
+  background: linear-gradient(135deg, #4CAF50, #45a049);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.child-login-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(76,175,80,0.3);
+}
+
+.child-login-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.child-login-back-btn {
+  margin-top: 15px;
+  padding: 12px;
+  background-color: #f5f5f5;
+  color: #666;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  width: 100%;
+  transition: all 0.3s;
+}
+
+.child-login-back-btn:hover {
+  background-color: #e0e0e0;
+}
+
+.child-login-error {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 14px;
+  border-left: 4px solid #c62828;
+}
+
+@media (max-width: 768px) {
+  .child-login-card {
+    padding: 30px 20px;
+  }
+  .child-login-title {
+    font-size: 28px;
+  }
+  .child-login-subtitle {
+    font-size: 20px;
+  }
+  .child-login-input {
+    font-size: 18px;
+    padding: 14px;
+  }
+  .child-login-button {
+    padding: 14px;
+  }
+}
